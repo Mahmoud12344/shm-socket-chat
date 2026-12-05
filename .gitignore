@@ -1,0 +1,12 @@
+build*/
+.vscode/
+.idea/
+.qtcreator/
+*.user
+*.user.*
+CMakeLists.txt.user*
+compile_commands.json
+*.o
+*.a
+.DS_Store
+notes-for-me*
