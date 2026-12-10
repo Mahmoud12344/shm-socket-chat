@@ -5,21 +5,52 @@
 
 #include "SocketBackend.h"
 
-// Starts hosting (if config.isHost is true) and connects to the chat server.
-// TODO(Socket Team):
-// 1. If config.isHost, call server_.start(config.port) and connect client_ to 127.0.0.1.
-// 2. Otherwise call client_.connectTo(config.ip, config.port, config.username).
-// 3. Hook client_.onLineReceived to parse lines, stamp local time, and invoke onMessageReceived.
+#include <ctime>
+#include <iomanip>
+#include <sstream>
+
 bool SocketBackend::connectSession(const ConnectionConfig& config) {
-    (void)config;
-    lastError_ = "Sockets backend not implemented yet";
+    client_.onLineReceived = [this](const std::string& line) {
+        const std::size_t separator = line.find(": ");
+        const std::string sender = separator == std::string::npos ? "Unknown" : line.substr(0, separator);
+        const std::string text = separator == std::string::npos ? line : line.substr(separator + 2);
+
+        std::time_t now = std::time(nullptr);
+        std::tm localTime{};
+        localtime_r(&now, &localTime);
+        std::ostringstream timestamp;
+        timestamp << std::put_time(&localTime, "%H:%M:%S");
+
+        if (onMessageReceived) {
+            onMessageReceived({sender, text, timestamp.str(), false});
+        }
+    };
+
+    if (config.isHost && !server_.start(config.port)) {
+        lastError_ = server_.lastError();
+        return false;
+    }
+
+    const std::string& ip = config.isHost ? std::string("127.0.0.1") : config.ip;
+    if (client_.connectTo(ip, config.port, config.username)) {
+        username_ = config.username;
+        lastError_.clear();
+        return true;
+    }
+
+    lastError_ = client_.lastError();
+    if (config.isHost) {
+        server_.stop();
+    }
     return false;
 }
 
 // Sends `text` through client_.sendLine() as a formatted message line.
-// TODO(Socket Team): Encode sender + text into a wire line and call client_.sendLine().
 void SocketBackend::sendMessage(const std::string& text) {
-    (void)text;
+    std::string line;
+    line.reserve(username_.size() + 2 + text.size());
+    line.append(username_).append(": ").append(text);
+    client_.sendLine(line);
 }
 
 // Tears down the client connection and stops the server if this process was hosting.

@@ -28,5 +28,6 @@ public:
 private:
     SocketServer server_;
     SocketClient client_;
+    std::string username_;
     std::string lastError_;
 };
