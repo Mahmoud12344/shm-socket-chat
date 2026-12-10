@@ -86,7 +86,7 @@ Think of the app like a **TV and a universal plug**:
 ## 3. Every Command Explained Simply
 
 > **Goal (What you are trying to make/do):** Get your Linux machine set up once, run your team's 1-word `make` command, and use Git branches cleanly.
-> **Simple Summary:** Step-by-step explanation of dependency installs, every `make` shortcut (`socket`, `shm`, `ui`, `all`, `run`, `clean`), and basic Git PR steps.
+> **Simple Summary:** Step-by-step explanation of dependency installs, every `make` shortcut (`socket-test`, `socket`, `shm`, `ui`, `all`, `run`, `clean`), and basic Git PR steps.
 > **Deliverable (Done when):** Dependencies are installed, your team's `make` command runs with zero errors, and your personal Git branch is created.
 
 ### 3.1 Installing Dependencies (Linux)
@@ -133,32 +133,35 @@ Every command below is typed inside the `os-chat/` folder. Each team gets its ow
    - **When to use it:** Anytime you forget the command names.
 
 2. **`make socket`** (Socket Team)
+   - **What it does:** Backward-compatible alias for `make socket-test`.
+
+3. **`make socket-test`** (Socket Team server smoke test)
    - **What it does step by step:**
      1. Runs CMake with `BUILD_SOCKET=ON`, `BUILD_SHM=OFF`, `BUILD_UI=OFF` into `build_socket/`.
      2. Compiles only `src/socket/*.cpp` and `cli_tests/test_socket.cpp`.
-     3. Runs `./build_socket/test_socket` automatically.
-   - **What you see right now (before implementation):** `SocketBackend connect failed: Sockets backend not implemented yet`.
+     3. Starts the server, connects two local TCP clients, and verifies one broadcast line.
+   - **Success output:** `PASS: SocketServer broadcast works on port <port>`.
 
-3. **`make shm`** (Shared Memory Team)
+4. **`make shm`** (Shared Memory Team)
    - **What it does step by step:**
      1. Runs CMake with `BUILD_SOCKET=OFF`, `BUILD_SHM=ON`, `BUILD_UI=OFF` into `build_shm/`.
      2. Compiles only `src/shm/*.cpp` and `cli_tests/test_shm.cpp` (links `rt` and `Threads`).
      3. Runs `./build_shm/test_shm` automatically.
    - **What you see right now (before implementation):** `ShmBackend connect failed: Shared memory backend not implemented yet`.
 
-4. **`make ui`** (UI Team)
+5. **`make ui`** (UI Team)
    - **What it does step by step:**
      1. Checks if `src/ui/main.cpp`, `MainWindow.h`, `MainWindow.cpp`, and `MainWindow.ui` exist yet.
      2. If they don't exist yet, prints a friendly reminder pointing to `src/ui/UI_SPEC.md` (and never breaks `make`).
      3. Once those 4 files exist, compiles only `src/ui/*` + Qt6 Widgets into `build_ui/` and launches `./build_ui/os_chat_gui`.
 
-5. **`make all`** (Integrated Build)
+6. **`make all`** (Integrated Build)
    - **What it does:** Turns ON `BUILD_SOCKET`, `BUILD_SHM`, and `BUILD_UI` together into `build/` and compiles everything. If Qt6 isn't installed on the machine, it prints a notice and still builds `test_socket` and `test_shm`.
 
-6. **`make run`** (Build Everything and Launch Full GUI)
+7. **`make run`** (Build Everything and Launch Full GUI)
    - **What it does:** Runs `make all` and then launches `./build/os_chat_gui` (the full app where `Mock`, `Sockets`, and `Shared Memory` are all linked in).
 
-7. **`make clean`**
+8. **`make clean`**
    - **What it does:** Runs `rm -rf build build_socket build_shm build_ui` to delete all compiled files so you can do a fresh build.
 
 ---
