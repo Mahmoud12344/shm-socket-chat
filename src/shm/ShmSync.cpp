@@ -1,37 +1,67 @@
 // File:    src/shm/ShmSync.cpp
 // Owner:   SHM Dev 1
-// Purpose: Implements the POSIX named semaphore wrapper (currently a safe stub).
-// Why:     Lets the SHM project compile and run safely while semaphore logic is added.
+// Purpose: Implements the POSIX named semaphore wrapper.
+// Why:     lock() uses a timeout so a crashed holder cannot freeze everyone forever.
 
 #include "ShmSync.h"
 
-// Opens or creates the POSIX named semaphore `semName` with initial value 1.
-// TODO(SHM Dev 1): Call sem_open(semName.c_str(), O_CREAT, 0666, 1) when `create` is true
-// (or sem_open(semName.c_str(), 0) otherwise); store handle or set lastError_ on SEM_FAILED.
+#include <cerrno>
+#include <cstring>
+#include <ctime>
+#include <fcntl.h>
+#include <sys/stat.h>
+
+ShmSync::~ShmSync() { close(false); }
+
 bool ShmSync::open(const std::string& semName, bool create) {
-    (void)semName;
-    (void)create;
-    lastError_ = "ShmSync not implemented yet";
-    return false;
+    if (sem_ != SEM_FAILED) close(false);
+
+    if (semName.empty() || semName[0] != '/') {
+        lastError_ = "Semaphore name must start with '/' (e.g. /os_chat_sem)";
+        return false;
+    }
+
+    // With O_CREAT but without O_EXCL: if it already exists we just open it and
+    // the initial value (1) is NOT applied again -> never resets a held lock.
+    sem_t* s = create ? sem_open(semName.c_str(), O_CREAT, 0666, 1u)
+                      : sem_open(semName.c_str(), 0);
+    if (s == SEM_FAILED) {
+        lastError_ = "sem_open(" + semName + ") failed: " + std::strerror(errno);
+        return false;
+    }
+    sem_  = s;
+    name_ = semName;
+    return true;
 }
 
-// Decrements (locks) the semaphore so only one process touches shared memory at a time.
-// TODO(SHM Dev 1): Call sem_wait() on the opened sem_t* handle.
-void ShmSync::lock() {
+bool ShmSync::lock(int timeoutMs) {
+    if (sem_ == SEM_FAILED) { lastError_ = "Semaphore is not open"; return false; }
+
+    timespec deadline{};
+    clock_gettime(CLOCK_REALTIME, &deadline);
+    deadline.tv_sec  += timeoutMs / 1000;
+    deadline.tv_nsec += static_cast<long>(timeoutMs % 1000) * 1000000L;
+    if (deadline.tv_nsec >= 1000000000L) { deadline.tv_sec++; deadline.tv_nsec -= 1000000000L; }
+
+    for (;;) {
+        if (sem_timedwait(sem_, &deadline) == 0) return true;
+        if (errno == EINTR) continue;               // interrupted by a signal: retry
+        lastError_ = (errno == ETIMEDOUT)
+            ? "Timed out waiting for the semaphore (a crashed run may have left it locked)"
+            : std::string("sem_timedwait failed: ") + std::strerror(errno);
+        return false;
+    }
 }
 
-// Increments (unlocks) the semaphore so other processes can access shared memory.
-// TODO(SHM Dev 1): Call sem_post() on the opened sem_t* handle.
 void ShmSync::unlock() {
+    if (sem_ != SEM_FAILED) sem_post(sem_);
 }
 
-// Releases this process's semaphore handle and optionally removes the global name.
-// TODO(SHM Dev 1): Call sem_close(), and sem_unlink() when `unlinkName` is true.
 void ShmSync::close(bool unlinkName) {
-    (void)unlinkName;
-}
-
-// Returns the human-readable error message from the most recent failed open().
-std::string ShmSync::lastError() const {
-    return lastError_;
+    if (sem_ != SEM_FAILED) {
+        sem_close(sem_);
+        sem_ = SEM_FAILED;
+    }
+    if (unlinkName && !name_.empty()) sem_unlink(name_.c_str());
+    name_.clear();
 }
