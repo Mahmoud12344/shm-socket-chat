@@ -4,20 +4,24 @@
 # Why:     Lets every team compile and run ONLY their own part in an isolated
 #          build_<team>/ folder without waiting on or breaking other teams.
 
-.PHONY: help socket shm ui all run clean
+.PHONY: help socket socket-test shm ui all run clean
 
 # Default target: prints the one-line command for each team.
 help:
 	@echo "OS Chat — per-team commands:"
-	@echo "  make socket  - Build & run Socket backend CLI test (build_socket/)"
+	@echo "  make socket-test - Build & run SocketServer smoke test (build_socket/)"
+	@echo "  make socket      - Alias for make socket-test"
 	@echo "  make shm     - Build & run Shared Memory CLI test (build_shm/)"
 	@echo "  make ui      - Build & run Qt6 UI standalone with MockBackend (build_ui/)"
 	@echo "  make all     - Build all targets together (build/)"
 	@echo "  make run     - Build all and launch full Qt6 GUI (./build/os_chat_gui)"
 	@echo "  make clean   - Remove all build directories"
 
-# Builds and runs ONLY the Socket backend + test_socket (no SHM, no Qt6).
-socket:
+# Backward-compatible alias for the SocketServer smoke test.
+socket: socket-test
+
+# Builds and runs the SocketServer smoke test (no SHM, no Qt6).
+socket-test:
 	cmake -S . -B build_socket -DBUILD_SOCKET=ON -DBUILD_SHM=OFF -DBUILD_UI=OFF
 	cmake --build build_socket
 	./build_socket/test_socket
