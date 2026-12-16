@@ -1,31 +1,40 @@
 // File:    src/shm/ShmSync.h
 // Owner:   SHM Dev 1
-// Purpose: Declares a simple POSIX named semaphore wrapper for mutual exclusion.
-// Why:     Keeps semaphore OS calls (sem_open/sem_wait/sem_post/sem_close) isolated
-//          in one small class so Dev 1 and Dev 2 can work without merge conflicts.
+// Purpose: Declares the POSIX named-semaphore wrapper used as a mutex.
+// Why:     Isolates sem_open/sem_timedwait/sem_post/sem_close in one small class.
 
-#pragma once
+#ifndef SHMSYNC_H
+#define SHMSYNC_H
+
+#include <semaphore.h>
 #include <string>
 
-// Wraps a POSIX named semaphore (`sem_t*`) used to guard shared memory reads/writes.
+// Thin wrapper around one POSIX named semaphore used as a mutex (value 1 = free).
 class ShmSync {
 public:
-    // Opens (and creates if `create` is true) the named semaphore `semName`.
-    // Returns true on success, or false with a reason in lastError().
+    ShmSync() = default;
+    ~ShmSync();
+    ShmSync(const ShmSync&) = delete;
+    ShmSync& operator=(const ShmSync&) = delete;
+
+    // semName must start with '/'. create=true -> O_CREAT (initial value 1,
+    // ignored if the semaphore already exists). create=false -> must exist.
     bool open(const std::string& semName, bool create);
 
-    // Acquires the semaphore (blocks until available) before reading/writing SHM.
-    void lock();
-
-    // Releases the semaphore after reading/writing SHM is finished.
+    // Wait up to timeoutMs for the key. Returns false on timeout/error
+    // (e.g. a crashed process died while holding it).
+    bool lock(int timeoutMs = 3000);
     void unlock();
 
-    // Closes the semaphore handle and unlinks `semName` from /dev/shm if `unlinkName` is true.
+    // sem_close(); if unlinkName also sem_unlink() (removes it from /dev/shm).
     void close(bool unlinkName);
 
-    // Returns the last error message set when open() fails.
-    std::string lastError() const;
+    std::string lastError() const { return lastError_; }
 
 private:
+    sem_t*      sem_ = SEM_FAILED;
+    std::string name_;
     std::string lastError_;
 };
+
+#endif
