@@ -1,33 +1,41 @@
-// File:    src/socket/SocketClient.h
-// Owner:   Sockets Dev 2
-// Purpose: Declares the TCP client connection and background reader class.
-// Why:     Isolates client-side connect/send/recv code in its own file so Dev 2
-//          can work independently from SocketServer.
-
 #pragma once
-#include <functional>
-#include <string>
 
-// Connects over TCP to a SocketServer, sends outgoing lines, and notifies a
-// callback whenever a complete line arrives from the server.
+#include <atomic>
+#include <functional>
+#include <mutex>
+#include <string>
+#include <thread>
+
+// Lifecycle/send calls are serialized by the caller. Callbacks run on the
+// reader thread and stay fixed until disconnect() joins it. Never reenter the
+// client from a callback; queue lifecycle work on the owning room worker.
 class SocketClient {
 public:
-    // Connects to the server at `ip`:`port` and registers `username`.
-    // Returns true on success, or false with a reason in lastError().
-    bool connectTo(const std::string& ip, int port, const std::string& username);
+    SocketClient() = default;
+    ~SocketClient();
+    SocketClient(const SocketClient&) = delete;
+    SocketClient& operator=(const SocketClient&) = delete;
 
-    // Sends a single formatted line over the connected TCP socket.
+    bool connectTo(const std::string& ip, int port);
+    // Supply one logical line, without CR/LF. The client appends its delimiter.
+    bool trySendLine(const std::string& line, std::string& error);
     void sendLine(const std::string& line);
-
-    // Closes the socket and joins the background reader thread.
     void disconnect();
-
-    // Returns the last error message set when connectTo() fails.
+    bool isConnected() const { return connected_.load(); }
     std::string lastError() const;
 
-    // Invoked on the reader thread whenever a full '\n'-terminated line arrives.
     std::function<void(const std::string&)> onLineReceived;
+    std::function<void(const std::string&)> onDisconnected;
 
 private:
+    void readerLoop(int fd);
+    void setError(const std::string& error);
+
+    // Only lifecycle calls close this descriptor, after the reader has joined.
+    int socketFd_ = -1;
+    std::atomic<bool> connected_{false};
+    std::atomic<bool> stopRequested_{true};
+    std::thread reader_;
+    mutable std::mutex errorMutex_;
     std::string lastError_;
 };

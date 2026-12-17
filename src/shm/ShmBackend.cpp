@@ -21,8 +21,8 @@
 
 namespace {
 
-std::string nowHHMMSS() {
-    std::time_t t = std::time(nullptr);
+std::string formatTime(std::chrono::system_clock::time_point time) {
+    std::time_t t = std::chrono::system_clock::to_time_t(time);
     std::tm tmv{};
     localtime_r(&t, &tmv);
     char buf[16];
@@ -62,20 +62,21 @@ bool processIsDead(pid_t pid) {
 }
 
 const char* kStaleHelp =
-    "Close every chat process, then run: rm -f /dev/shm/os_chat_* /dev/shm/sem.os_chat_*";
+    "Check the room names and layout version. Only remove stale room objects after all participants have exited.";
 
 } // namespace
 
 ShmBackend::~ShmBackend() { disconnectSession(); }
 
-void ShmBackend::postLocked(const std::string& sender, const std::string& text, bool isSystem) {
+std::uint64_t ShmBackend::postLocked(const std::string& sender, const std::string& text, bool isSystem) {
     std::uint64_t seq = ring_->writeSeq + 1;
-    ShmMessageSlot& s = ring_->slots[seq % kShmMaxMessages];
+    ShmMessageSlot& s = ring_->messages[seq % kShmMaxMessages];
     copyStr(s.sender, sizeof(s.sender), sender);
     copyStr(s.text,   sizeof(s.text),   text);
     s.isSystem = isSystem ? 1 : 0;
     s.seq      = seq;
     ring_->writeSeq = seq;          // publish last, after the slot is filled
+    return seq;
 }
 
 int ShmBackend::reapDeadUsersLocked() {
@@ -100,6 +101,56 @@ int ShmBackend::reapDeadUsersLocked() {
     return removed;
 }
 
+bool ShmBackend::inspectRoom(const ConnectionConfig& cfg, RoomInfo& info, std::string& error) {
+    info = {};
+    // Use separate handles so inspection cannot change an active session's map,
+    // user slot, cursor, callbacks, or metrics. Neither open call creates objects.
+    ShmSync inspectionLock;
+    if (!inspectionLock.open(cfg.semName, false)) {
+        error = "Room unavailable: " + inspectionLock.lastError();
+        return false;
+    }
+    if (!inspectionLock.lock(error, 200)) return false;
+
+    const int fd = shm_open(cfg.shmKey.c_str(), O_RDONLY, 0);
+    if (fd < 0) {
+        error = std::string("Room unavailable: ") + std::strerror(errno);
+        inspectionLock.unlock();
+        return false;
+    }
+    struct stat st{};
+    if (fstat(fd, &st) != 0 || st.st_size != static_cast<off_t>(sizeof(ShmRingBuffer))) {
+        error = "The room has an incompatible shared-memory layout.";
+        ::close(fd);
+        inspectionLock.unlock();
+        return false;
+    }
+    void* mapping = mmap(nullptr, sizeof(ShmRingBuffer), PROT_READ, MAP_SHARED, fd, 0);
+    const int mappingError = errno;
+    ::close(fd);
+    if (mapping == MAP_FAILED) {
+        error = std::string("Cannot inspect room: ") + std::strerror(mappingError);
+        inspectionLock.unlock();
+        return false;
+    }
+    const auto* room = static_cast<const ShmRingBuffer*>(mapping);
+    const bool valid = room->magic == kShmLayoutMagic;
+    if (valid) {
+        for (int i = 0; i < kShmMaxUsers; ++i) {
+            if (room->userNames[i][0] == '\0' || processIsDead(room->userPids[i])) continue;
+            info.participants.emplace_back(room->userNames[i], strnlen(room->userNames[i], kShmMaxSender));
+        }
+        info.maxUsers = kShmMaxUsers;
+        info.maxMessages = kShmMaxMessages;
+        info.maxMessageBytes = kShmMaxText - 1;
+        info.memoryBytes = sizeof(ShmRingBuffer);
+    }
+    munmap(mapping, sizeof(ShmRingBuffer));
+    inspectionLock.unlock();
+    if (!valid) error = "The room has an incompatible shared-memory layout.";
+    return valid;
+}
+
 bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
     if (connected_) { lastError_ = "Already connected"; return false; }
 
@@ -112,17 +163,23 @@ bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
         return false;
     }
 
+    if (cfg.username.size() >= kShmMaxSender || cfg.username.find('\0') != std::string::npos) {
+        lastError_ = "Shared-memory usernames must contain at most 31 UTF-8 bytes without NUL characters.";
+        return false;
+    }
+    stats_ = {};
+    stats_.detail = cfg.shmKey;
     username_ = cfg.username.empty() ? "anonymous" : cfg.username;
     shmKey_   = cfg.shmKey;
     mySlot_   = -1;
 
-    if (!sync_.open(cfg.semName, cfg.createIfMissing)) {
+    if (!sync_.open(cfg.semName, cfg.createIfMissing || cfg.createExclusively)) {
         lastError_ = sync_.lastError();
-        if (!cfg.createIfMissing) lastError_ += " (room does not exist; tick 'Create if missing')";
+        if (!cfg.createIfMissing) lastError_ += " (room does not exist; choose Create new room)";
         return false;
     }
-    if (!sync_.lock()) {
-        lastError_ = sync_.lastError() + ". " + kStaleHelp;
+    if (!sync_.lock(lastError_)) {
+        lastError_ += std::string(". ") + kStaleHelp;
         sync_.close(false);
         return false;
     }
@@ -132,14 +189,22 @@ bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
         lastError_ = msg;
         if (ring_ && ring_ != MAP_FAILED) munmap(ring_, sizeof(ShmRingBuffer));
         ring_ = nullptr;
-        if (fd_ >= 0) { ::close(fd_); fd_ = -1; }
+        if (fd_ >= 0) {
+            ::close(fd_);
+            fd_ = -1;
+            if (cfg.createExclusively) shm_unlink(cfg.shmKey.c_str());
+        }
         sync_.unlock();
         sync_.close(false);
         return false;
     };
 
-    int flags = O_RDWR | (cfg.createIfMissing ? O_CREAT : 0);
+    int flags = O_RDWR;
+    if (cfg.createExclusively) flags |= O_CREAT | O_EXCL;
+    else if (cfg.createIfMissing) flags |= O_CREAT;
     fd_ = shm_open(cfg.shmKey.c_str(), flags, 0666);
+    if (fd_ < 0 && errno == EEXIST && cfg.createExclusively)
+        return fail("This room already exists. Choose Join room to inspect and enter it.");
     if (fd_ < 0)
         return fail("shm_open(" + cfg.shmKey + ") failed: " + std::strerror(errno));
 
@@ -149,6 +214,8 @@ bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
 
     const auto size = static_cast<std::size_t>(st.st_size);
     if (size == 0) {
+        if (!cfg.createIfMissing && !cfg.createExclusively)
+            return fail("This room has not finished initialization. Refresh its preview and try again.");
         // New object: size it BEFORE mmap, otherwise touching the mapping gives SIGBUS.
         if (ftruncate(fd_, sizeof(ShmRingBuffer)) != 0)
             return fail(std::string("ftruncate failed: ") + std::strerror(errno));
@@ -161,6 +228,8 @@ bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
         return fail(std::string("mmap failed: ") + std::strerror(errno));
     ring_ = static_cast<ShmRingBuffer*>(p);
 
+    if (ring_->magic == 0 && !cfg.createIfMissing && !cfg.createExclusively)
+        return fail("This room has not finished initialization. Refresh its preview and try again.");
     if (ring_->magic == 0) ring_->magic = kShmLayoutMagic;               // brand-new region
     else if (ring_->magic != kShmLayoutMagic)
         return fail(std::string("Existing shared memory has a different layout (older build?). ") + kStaleHelp);
@@ -179,6 +248,7 @@ bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
     ring_->activeUsers++;
     mySlot_ = freeSlot;
 
+    ownSeq_.fill(0);
     lastSeenSeq_ = ring_->writeSeq;                 // no old history; we do see our own join notice
     postLocked("System", username_ + " joined", true);
     sync_.unlock();
@@ -190,12 +260,34 @@ bool ShmBackend::connectSession(const ConnectionConfig& cfg) {
 }
 
 void ShmBackend::sendMessage(const std::string& text) {
-    if (!connected_) { lastError_ = "Not connected"; return; }
-    if (text.empty()) return;
+    if (text.empty() && connected_) return;
+    if (publish(text, lastError_)) {
+        std::lock_guard lock(statsMutex_);
+        ++stats_.messagesSent;
+        if (onStatsUpdated) onStatsUpdated(stats_);
+    }
+}
 
-    if (!sync_.lock()) { lastError_ = sync_.lastError(); return; }
-    postLocked(username_, text, false);
+bool ShmBackend::trySendMessage(const std::string& text, std::string& error) {
+    if (text.empty() || text.size() >= kShmMaxText || text.find('\0') != std::string::npos) {
+        error = "Messages must contain 1 to " + std::to_string(kShmMaxText - 1)
+                + " bytes of text without NUL characters.";
+        return false;
+    }
+    if (!publish(text, error)) return false;
+    std::lock_guard lock(statsMutex_);
+    ++stats_.messagesSent;
+    if (onStatsUpdated) onStatsUpdated(stats_);
+    return true;
+}
+
+bool ShmBackend::publish(const std::string& text, std::string& error) {
+    if (!connected_) { error = "Not connected"; return false; }
+    if (!sync_.lock(error)) return false;
+    const auto seq = postLocked(username_, text, false);
+    ownSeq_[seq % kShmMaxMessages] = seq;
     sync_.unlock();
+    return true;
 }
 
 void ShmBackend::readerLoop() {
@@ -207,7 +299,8 @@ void ShmBackend::readerLoop() {
         std::vector<ChatMessage> batch;
         std::vector<std::string> users;
 
-        if (sync_.lock(200)) {
+        std::string lockError;
+        if (sync_.lock(lockError, 200)) {
             // Heartbeat: every ~500 ms check that every listed user's process is still alive.
             // Done BEFORE reading the ring so the "left" notices it posts are delivered this round.
             if (tick++ % 10 == 0) reapDeadUsersLocked();
@@ -217,13 +310,17 @@ void ShmBackend::readerLoop() {
                 lastSeenSeq_ = ring_->writeSeq - kShmMaxMessages;
 
             for (std::uint64_t seq = lastSeenSeq_ + 1; seq <= ring_->writeSeq; ++seq) {
-                const ShmMessageSlot& s = ring_->slots[seq % kShmMaxMessages];
+                const ShmMessageSlot& s = ring_->messages[seq % kShmMaxMessages];
                 if (s.seq != seq) continue;          // slot already overwritten
                 ChatMessage m;
                 m.sender    = s.sender;
                 m.text      = s.text;
-                m.timestamp = nowHHMMSS();
+                const auto observed = std::chrono::system_clock::now();
+                m.timestamp = formatTime(observed);
                 m.isSystem  = (s.isSystem != 0);
+                const bool own = !m.isSystem && ownSeq_[seq % kShmMaxMessages] == seq;
+                m.observedAt = observed;
+                m.ownWrite = own;
                 batch.push_back(std::move(m));
             }
             lastSeenSeq_ = ring_->writeSeq;
@@ -238,8 +335,17 @@ void ShmBackend::readerLoop() {
         }
 
         // Callbacks run OUTSIDE the lock so a slow UI can never block other processes.
-        if (onMessageReceived)
-            for (const auto& m : batch) onMessageReceived(m);
+        for (const auto& message : batch) {
+            if (onMessageReceived) onMessageReceived(message);
+        }
+        {
+            std::lock_guard lock(statsMutex_);
+            for (const auto& message : batch)
+                if (!message.isSystem && !message.ownWrite) ++stats_.messagesReceived;
+            stats_.onlineUsers = static_cast<int>(users.size());
+            if (onStatsUpdated && (firstRound || users != lastUsers || !batch.empty()))
+                onStatsUpdated(stats_);
+        }
 
         if (firstRound || users != lastUsers) {
             lastUsers = users;
@@ -260,7 +366,8 @@ void ShmBackend::disconnectSession() {
     if (reader_.joinable()) reader_.join();
 
     bool last = false;
-    if (sync_.lock()) {
+    std::string lockError;
+    if (sync_.lock(lockError)) {
         postLocked("System", username_ + " left", true);
 
         // Free MY slot (by index + PID, so users with the same name never clash).

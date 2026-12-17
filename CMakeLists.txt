@@ -33,11 +33,16 @@ if(BUILD_SOCKET)
         src/socket/SocketClient.cpp
         src/socket/SocketBackend.cpp
     )
-    target_include_directories(socket_backend PUBLIC include src/socket)
+    target_include_directories(socket_backend PUBLIC include src/socket src/socket/include)
     target_link_libraries(socket_backend PUBLIC Threads::Threads)
 
     add_executable(test_socket cli_tests/test_socket.cpp)
     target_link_libraries(test_socket PRIVATE socket_backend)
+
+    add_executable(test_socket_client cli_tests/test_socket_client.cpp)
+    target_link_libraries(test_socket_client PRIVATE socket_backend)
+    add_executable(test_server_runtime cli_tests/test_server_runtime.cpp)
+    target_link_libraries(test_server_runtime PRIVATE socket_backend)
 endif()
 
 # Static library + standalone CLI test for the Shared Memory team.
@@ -52,6 +57,10 @@ if(BUILD_SHM)
 
     add_executable(test_shm cli_tests/test_shm.cpp)
     target_link_libraries(test_shm PRIVATE shm_backend)
+
+    add_executable(test_shm_contract EXCLUDE_FROM_ALL
+        cli_tests/test_shm_contract.cpp)
+    target_link_libraries(test_shm_contract PRIVATE shm_backend)
 endif()
 
 # Qt6 Widgets GUI: automatically built once src/ui/main.cpp, MainWindow.h/.cpp/.ui exist.
