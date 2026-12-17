@@ -22,7 +22,7 @@ option(BUILD_SHM "Build Shared Memory backend and CLI test" ON)
 option(BUILD_UI "Build Qt6 Widgets GUI" ON)
 
 # Needed for std::thread / POSIX threads on Linux when building either backend.
-if(BUILD_SOCKET OR BUILD_SHM)
+if(BUILD_SOCKET OR BUILD_SHM OR BUILD_UI)
     find_package(Threads REQUIRED)
 endif()
 
@@ -77,20 +77,45 @@ if(BUILD_UI)
         endif()
 
         if(Qt6_FOUND)
-            add_executable(os_chat_gui
-                src/ui/main.cpp
+            set(OS_CHAT_UI_SOURCES
+                src/ui/ChatView.cpp
+                src/ui/Theme.cpp
+                src/ui/SessionStore.cpp
+                src/ui/ConnectionWizard.cpp
+                src/ui/RoomSession.cpp
+                src/ui/RoomPage.cpp
                 src/ui/MainWindow.cpp
                 src/ui/MainWindow.h
                 src/ui/MainWindow.ui
             )
+            add_executable(os_chat_gui src/ui/main.cpp ${OS_CHAT_UI_SOURCES})
+            add_executable(test_room_workspace EXCLUDE_FROM_ALL
+                ui_tests/test_room_workspace.cpp ${OS_CHAT_UI_SOURCES})
+            set_target_properties(test_room_workspace PROPERTIES AUTOMOC ON AUTOUIC ON)
+            target_include_directories(test_room_workspace PRIVATE include src/ui)
+            target_link_libraries(test_room_workspace PRIVATE Qt6::Widgets Threads::Threads)
             # AUTOMOC handles Q_OBJECT/signals/slots; AUTOUIC turns MainWindow.ui into ui_MainWindow.h.
             set_target_properties(os_chat_gui PROPERTIES AUTOMOC ON AUTOUIC ON)
-            target_include_directories(os_chat_gui PRIVATE include src/ui)
-            target_link_libraries(os_chat_gui PRIVATE Qt6::Widgets)
+            target_include_directories(os_chat_gui PRIVATE include src/ui src/ui/include)
+            target_link_libraries(os_chat_gui PRIVATE Qt6::Widgets Threads::Threads)
 
             if(BUILD_SOCKET)
+                set(OS_CHAT_SERVER_SOURCES
+                    src/ui/ServerWindow.cpp src/ui/include/ServerWindow.h
+                    src/ui/ServerSession.cpp src/ui/include/ServerSession.h)
+                target_sources(os_chat_gui PRIVATE ${OS_CHAT_SERVER_SOURCES})
                 target_link_libraries(os_chat_gui PRIVATE socket_backend)
                 target_compile_definitions(os_chat_gui PRIVATE HAS_SOCKET_BACKEND)
+                add_executable(test_server_console EXCLUDE_FROM_ALL
+                    ui_tests/test_server_console.cpp ${OS_CHAT_UI_SOURCES} ${OS_CHAT_SERVER_SOURCES})
+                set_target_properties(test_server_console PROPERTIES AUTOMOC ON AUTOUIC ON)
+                target_include_directories(test_server_console PRIVATE include src/ui src/ui/include)
+                target_link_libraries(test_server_console PRIVATE Qt6::Widgets Threads::Threads socket_backend)
+                target_compile_definitions(test_server_console PRIVATE HAS_SOCKET_BACKEND)
+                if(BUILD_SHM)
+                    target_link_libraries(test_server_console PRIVATE shm_backend)
+                    target_compile_definitions(test_server_console PRIVATE HAS_SHM_BACKEND)
+                endif()
             endif()
 
             if(BUILD_SHM)
