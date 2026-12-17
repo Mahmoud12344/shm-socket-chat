@@ -34,8 +34,8 @@ bool ShmSync::open(const std::string& semName, bool create) {
     return true;
 }
 
-bool ShmSync::lock(int timeoutMs) {
-    if (sem_ == SEM_FAILED) { lastError_ = "Semaphore is not open"; return false; }
+bool ShmSync::lock(std::string& error, int timeoutMs) {
+    if (sem_ == SEM_FAILED) { error = "Semaphore is not open"; return false; }
 
     timespec deadline{};
     clock_gettime(CLOCK_REALTIME, &deadline);
@@ -46,7 +46,7 @@ bool ShmSync::lock(int timeoutMs) {
     for (;;) {
         if (sem_timedwait(sem_, &deadline) == 0) return true;
         if (errno == EINTR) continue;               // interrupted by a signal: retry
-        lastError_ = (errno == ETIMEDOUT)
+        error = (errno == ETIMEDOUT)
             ? "Timed out waiting for the semaphore (a crashed run may have left it locked)"
             : std::string("sem_timedwait failed: ") + std::strerror(errno);
         return false;

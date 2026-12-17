@@ -1,0 +1,47 @@
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="windowTitle"><string>OS Chat</string></property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QHBoxLayout" name="rootLayout">
+    <property name="spacing"><number>0</number></property>
+    <property name="leftMargin"><number>0</number></property>
+    <property name="rightMargin"><number>0</number></property>
+    <property name="topMargin"><number>0</number></property>
+    <property name="bottomMargin"><number>0</number></property>
+    <item>
+     <widget class="QSplitter" name="workspaceSplitter">
+      <property name="orientation"><enum>Qt::Horizontal</enum></property>
+      <property name="childrenCollapsible"><bool>false</bool></property>
+      <widget class="QWidget" name="roomSidebar">
+       <layout class="QVBoxLayout" name="sidebarLayout">
+        <property name="leftMargin"><number>10</number></property>
+        <property name="rightMargin"><number>10</number></property>
+        <property name="topMargin"><number>10</number></property>
+        <property name="bottomMargin"><number>10</number></property>
+        <item><widget class="QPushButton" name="profileButton"><property name="text"><string>Set display name</string></property></widget></item>
+        <item><widget class="QLabel" name="roomsHeading"><property name="text"><string>Rooms</string></property></widget></item>
+        <item><widget class="QListWidget" name="roomList"><property name="minimumSize"><size><width>140</width><height>0</height></size></property><property name="textElideMode"><enum>Qt::ElideRight</enum></property><property name="horizontalScrollBarPolicy"><enum>Qt::ScrollBarAlwaysOff</enum></property></widget></item>
+        <item><widget class="QPushButton" name="addRoomButton"><property name="text"><string>Add room…</string></property></widget></item>
+       </layout>
+      </widget>
+      <widget class="QStackedWidget" name="roomStack">
+       <widget class="QWidget" name="welcomePage">
+        <layout class="QVBoxLayout" name="welcomeLayout">
+         <item><spacer name="welcomeTop"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>0</width><height>40</height></size></property></spacer></item>
+         <item><widget class="QLabel" name="welcomeTitle"><property name="text"><string>Start a conversation</string></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+         <item><widget class="QLabel" name="welcomeText"><property name="text"><string>Open a room to chat. Your conversations stay available during this app session.</string></property><property name="wordWrap"><bool>true</bool></property><property name="alignment"><set>Qt::AlignCenter</set></property></widget></item>
+         <item><widget class="QPushButton" name="welcomeAddButton"><property name="text"><string>Open a room…</string></property></widget></item>
+         <item><spacer name="welcomeBottom"><property name="orientation"><enum>Qt::Vertical</enum></property><property name="sizeHint" stdset="0"><size><width>0</width><height>40</height></size></property></spacer></item>
+        </layout>
+       </widget>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

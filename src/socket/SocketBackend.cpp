@@ -1,65 +1,88 @@
-// File:    src/socket/SocketBackend.cpp
-// Owner:   Socket Team (Sockets Dev 1 & Dev 2)
-// Purpose: Implements SocketBackend, gluing SocketServer/SocketClient to IChatBackend.
-// Why:     Translates between raw socket lines and IChatBackend callbacks/structs.
-
 #include "SocketBackend.h"
-
 #include <ctime>
-#include <iomanip>
-#include <sstream>
+
+SocketBackend::~SocketBackend() { disconnectSession(); }
 
 bool SocketBackend::connectSession(const ConnectionConfig& config) {
-    client_.onLineReceived = [this](const std::string& line) {
-        const std::size_t separator = line.find(": ");
-        const std::string sender = separator == std::string::npos ? "Unknown" : line.substr(0, separator);
-        const std::string text = separator == std::string::npos ? line : line.substr(separator + 2);
-
-        std::time_t now = std::time(nullptr);
-        std::tm localTime{};
-        localtime_r(&now, &localTime);
-        std::ostringstream timestamp;
-        timestamp << std::put_time(&localTime, "%H:%M:%S");
-
-        if (onMessageReceived) {
-            onMessageReceived({sender, text, timestamp.str(), false});
-        }
-    };
-
-    if (config.isHost && !server_.start(config.port)) {
-        lastError_ = server_.lastError();
+    if (isConnected()) { lastError_ = "Already connected"; return false; }
+    disconnectSession();
+    const auto first = config.username.find_first_not_of(" \t\r\n");
+    const auto last = config.username.find_last_not_of(" \t\r\n");
+    const std::string username = first == std::string::npos ? std::string()
+        : config.username.substr(first, last - first + 1);
+    if (username.empty() || username.size() > 31 ||
+        config.username.find_first_of("\r\n") != std::string::npos ||
+        config.username.find('\0') != std::string::npos || config.username.find(": ") != std::string::npos) {
+        lastError_ = "Use a display name of 1–31 UTF-8 bytes without CR, LF, NUL or ': '";
         return false;
     }
-
-    const std::string& ip = config.isHost ? std::string("127.0.0.1") : config.ip;
-    if (client_.connectTo(ip, config.port, config.username)) {
-        username_ = config.username;
-        lastError_.clear();
-        return true;
-    }
-
-    lastError_ = client_.lastError();
+    username_ = username;
+    stats_ = {};
+    stats_.detail = "TCP line broadcast · Use distinct display names; participant information is unavailable";
+    client_.onLineReceived = [this](const std::string& line) { handleLine(line); };
+    client_.onDisconnected = [this](const std::string& reason) {
+        if (onConnectionLost) onConnectionLost(reason);
+    };
     if (config.isHost) {
-        server_.stop();
+        if (!server_.start(config.port)) { lastError_ = server_.lastError(); return false; }
+        hosting_ = true;
     }
-    return false;
+    if (!client_.connectTo(config.isHost ? "127.0.0.1" : config.ip, config.port)) {
+        lastError_ = client_.lastError();
+        disconnectSession();
+        return false;
+    }
+    lastError_.clear();
+    // A peer can send immediately after connect, so reader emissions and this
+    // initial snapshot use the same lock. Callbacks only enqueue GUI events.
+    std::lock_guard lock(statsMutex_);
+    if (onStatsUpdated) onStatsUpdated(stats_);
+    return true;
 }
 
-// Sends `text` through client_.sendLine() as a formatted message line.
-void SocketBackend::sendMessage(const std::string& text) {
-    std::string line;
-    line.reserve(username_.size() + 2 + text.size());
-    line.append(username_).append(": ").append(text);
-    client_.sendLine(line);
+bool SocketBackend::trySendMessage(const std::string& text, std::string& error) {
+    error.clear();
+    if (text.empty() || text.size() > 1000 || text.find_first_of("\r\n") != std::string::npos ||
+        text.find('\0') != std::string::npos) {
+        error = "Messages must contain 1–1000 UTF-8 bytes without CR, LF or NUL";
+        return false;
+    }
+    if (!client_.trySendLine(username_ + ": " + text, error)) return false;
+    std::lock_guard lock(statsMutex_);
+    ++stats_.messagesSent;
+    if (onStatsUpdated) onStatsUpdated(stats_);
+    return true;
 }
 
-// Tears down the client connection and stops the server if this process was hosting.
+void SocketBackend::sendMessage(const std::string& text) { trySendMessage(text, lastError_); }
+
+void SocketBackend::handleLine(const std::string& line) {
+    const auto separator = line.find(": ");
+    ChatMessage message;
+    message.sender = separator == std::string::npos ? "Unknown" : line.substr(0, separator);
+    if (message.sender.empty()) message.sender = "Unknown";
+    message.text = separator == std::string::npos ? line : line.substr(separator + 2);
+    // The existing protocol identifies a sender by its display-name prefix.
+    message.ownWrite = message.sender == username_;
+    const auto time = std::chrono::system_clock::to_time_t(message.observedAt);
+    std::tm local{};
+    localtime_r(&time, &local);
+    char stamp[16];
+    std::strftime(stamp, sizeof(stamp), "%H:%M:%S", &local);
+    message.timestamp = stamp;
+    if (onMessageReceived) onMessageReceived(message);
+    if (!message.ownWrite) {
+        std::lock_guard lock(statsMutex_);
+        ++stats_.messagesReceived;
+        if (onStatsUpdated) onStatsUpdated(stats_);
+    }
+}
+
 void SocketBackend::disconnectSession() {
+    // Join before username, metrics, or callbacks can be changed or destroyed.
     client_.disconnect();
-    server_.stop();
-}
-
-// Returns the human-readable error message from the last failed connectSession().
-std::string SocketBackend::lastError() const {
-    return lastError_;
+    if (hosting_) {
+        server_.stop();
+        hosting_ = false;
+    }
 }

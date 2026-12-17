@@ -1,33 +1,29 @@
-// File:    src/socket/SocketBackend.h
-// Owner:   Socket Team (Sockets Dev 1 & Dev 2)
-// Purpose: Declares SocketBackend, the IChatBackend adapter for TCP sockets.
-// Why:     Combines SocketServer (when hosting) and SocketClient behind the single
-//          IChatBackend interface so MainWindow never touches sockets directly.
-
 #pragma once
 #include "IChatBackend.h"
 #include "SocketClient.h"
 #include "SocketServer.h"
+#include <mutex>
 #include <string>
 
-// Implements IChatBackend using TCP sockets + multithreading.
+// Owns a TCP client and, in host mode, its server. Implements the common contract
+// directly; reader callbacks and send operations share only the metrics mutex.
 class SocketBackend : public IChatBackend {
 public:
-    // Starts a host server (if config.isHost) and/or connects the TCP client.
+    ~SocketBackend() override;
     bool connectSession(const ConnectionConfig& config) override;
-
-    // Formats and sends a user chat message over the active socket connection.
     void sendMessage(const std::string& text) override;
-
-    // Disconnects the client and stops the server (if hosting).
+    bool trySendMessage(const std::string& text, std::string& error) override;
     void disconnectSession() override;
-
-    // Returns why connectSession() failed, if it returned false.
-    std::string lastError() const override;
+    std::string lastError() const override { return lastError_; }
+    bool isConnected() const override { return client_.isConnected(); }
 
 private:
+    void handleLine(const std::string& line);
     SocketServer server_;
     SocketClient client_;
+    bool hosting_ = false;
     std::string username_;
     std::string lastError_;
+    std::mutex statsMutex_;
+    Telemetry stats_;
 };

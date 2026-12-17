@@ -23,7 +23,7 @@ public:
 
     // Wait up to timeoutMs for the key. Returns false on timeout/error
     // (e.g. a crashed process died while holding it).
-    bool lock(int timeoutMs = 3000);
+    bool lock(std::string& error, int timeoutMs = 3000);
     void unlock();
 
     // sem_close(); if unlinkName also sem_unlink() (removes it from /dev/shm).

@@ -34,7 +34,7 @@ struct ShmRingBuffer {
     std::uint64_t  writeSeq;                                // last message number written (0 = none yet)
     char           userNames[kShmMaxUsers][kShmMaxSender];  // "" = free slot
     std::int32_t   userPids[kShmMaxUsers];                  // PID owning each slot, used to detect crashed users
-    ShmMessageSlot slots[kShmMaxMessages];                  // message n lives in slots[n % 32]
+    ShmMessageSlot messages[kShmMaxMessages];                  // message n lives in messages[n % 32]
 };
 
 // NOTE: a freshly ftruncate()'d object is all zeros, which is a valid empty
