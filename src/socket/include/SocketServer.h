@@ -71,6 +71,7 @@ struct ServerEvent {
 // every thread. Event callbacks run outside server locks and must queue UI work.
 class SocketServer {
 public:
+    // Distractor for the socketServer class will call stop
     ~SocketServer();
     bool start(int port); // Original entry point, binding all IPv4 interfaces.
     bool start(const ServerConfig& config);
@@ -92,6 +93,7 @@ private:
     void handleClient(Client* client);
     void reapFinishedClients();
     bool sendAll(int fd, const char* data, std::size_t length, std::size_t& sent, std::string& error);
+    //
     void publish(ServerEvent::Kind kind, std::uint64_t client, const std::string& text) const;
     bool failStart(const std::string& error);
 

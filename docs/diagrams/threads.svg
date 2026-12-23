@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 329" width="1040" height="329" role="img"><title>Which thread handles each event?</title>
+<rect x="0" y="0" width="1040" height="329" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">Which thread handles each event?</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">07   /   THREADS</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="31.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="137.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#90b7ff">Qt GUI thread</text>
+<path d="M137.0,148 L137.0,306" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="414.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="520.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#f5f8fc">Room worker</text>
+<path d="M520.0,148 L520.0,306" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="797.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="903.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#60e8c2">Backend reader</text>
+<path d="M903.0,148 L903.0,306" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M137.0,202 L520.0,202" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M509.7697057352859,208.2722467471679 L520.0,202 L509.7697057352859,195.7277532528321" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="154.5" y="171" width="348" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="328.5" y="190" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Send • queue RoomSession::send()</text>
+<path d="M903.0,261 L137.0,261" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M147.23029426471408,254.7277532528321 L137.0,261 L147.23029426471408,267.2722467471679" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="296.0" y="230" width="448" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="520.0" y="249" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Receive • queue the message for MainWindow</text>
+</svg>

@@ -1,0 +1,3 @@
+  sudo dnf install -y gcc-c++ cmake make
+  # Needed for GUI (UI dev & final integration):
+  sudo dnf install -y qt6-qtbase-devel

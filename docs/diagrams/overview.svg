@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 358" width="1040" height="358" role="img"><title>One Send button, two delivery paths</title>
+<rect x="0" y="0" width="1040" height="358" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">One Send button, two delivery paths</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">01   /   OS CHAT</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="34" y="166" width="208" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="35" y="178" width="4" height="58" rx="2" fill="#f5f8fc" stroke="none" stroke-width="2"/>
+<text x="138.0" y="199" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#f5f8fc">Maya sends</text>
+<text x="138.0" y="226" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">“Hi”</text>
+<rect x="797" y="166" width="209" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="798" y="178" width="4" height="58" rx="2" fill="#f5f8fc" stroke="none" stroke-width="2"/>
+<text x="901.5" y="199" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#f5f8fc">Omar reads</text>
+<text x="901.5" y="226" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">“Hi”</text>
+<rect x="377" y="102" width="286" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="378" y="114" width="4" height="58" rx="2" fill="#ffb574" stroke="none" stroke-width="2"/>
+<text x="520.0" y="135" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffb574">TCP server</text>
+<text x="520.0" y="162" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Local or network</text>
+<path d="M242,192 L263,192 L263,143 L367,143" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M356.7697057352859,149.2722467471679 L367,143 L356.7697057352859,136.7277532528321" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M663,143 L776,143 L776,192 L790,192" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M779.7697057352859,198.2722467471679 L790,192 L779.7697057352859,185.7277532528321" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="315" y="131" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ffb574">Send line</text>
+<text x="721" y="131" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#ffb574">Broadcast</text>
+<rect x="377" y="230" width="286" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="378" y="242" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="520.0" y="263" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">Shared memory</text>
+<text x="520.0" y="290" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Same Linux host</text>
+<path d="M242,222 L263,222 L263,271 L367,271" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M356.7697057352859,277.2722467471679 L367,271 L356.7697057352859,264.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M663,271 L776,271 L776,222 L790,222" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M779.7697057352859,228.2722467471679 L790,222 L779.7697057352859,215.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="315" y="259" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#60e8c2">Write slot</text>
+<text x="721" y="259" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#60e8c2">Omar polls</text>
+</svg>

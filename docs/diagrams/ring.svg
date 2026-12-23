@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 490" width="1040" height="490" role="img"><title>What happens after 32 writes?</title>
+<rect x="0" y="0" width="1040" height="490" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">What happens after 32 writes?</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">06   /   RING BUFFER</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M240.0,194.21 L240.0,151.0" fill="none" stroke="#60e8c2" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="240.0" y="122.69" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#60e8c2">0</text>
+<path d="M260.64,196.24 L269.07,153.86" fill="none" stroke="#ffb574" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="274.59" y="126.1" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#ffb574">1</text>
+<path d="M280.48,202.26 L297.02,162.34" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M298.77,212.04 L322.78,176.11" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M314.8,225.2 L345.36,194.64" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M327.96,241.23 L363.89,217.22" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M337.74,259.52 L377.66,242.98" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.76,279.36 L386.14,270.93" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M345.79,300.0 L389.0,300.0" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M343.76,320.64 L386.14,329.07" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M337.74,340.48 L377.66,357.02" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M327.96,358.77 L363.89,382.78" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M314.8,374.8 L345.36,405.36" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M298.77,387.96 L322.78,423.89" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M280.48,397.74 L297.02,437.66" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M260.64,403.76 L269.07,446.14" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M240.0,405.79 L240.0,449.0" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M219.36,403.76 L210.93,446.14" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M199.52,397.74 L182.98,437.66" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M181.23,387.96 L157.22,423.89" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M165.2,374.8 L134.64,405.36" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M152.04,358.77 L116.11,382.78" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M142.26,340.48 L102.34,357.02" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M136.24,320.64 L93.86,329.07" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M134.21,300.0 L91.0,300.0" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M136.24,279.36 L93.86,270.93" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M142.26,259.52 L102.34,242.98" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M152.04,241.23 L116.11,217.22" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M165.2,225.2 L134.64,194.64" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M181.23,212.04 L157.22,176.11" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M199.52,202.26 L182.98,162.34" fill="none" stroke="#344963" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M219.36,196.24 L210.93,153.86" fill="none" stroke="#60e8c2" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="205.41" y="126.1" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#60e8c2">31</text>
+<text x="240" y="303" font-family="Arial, sans-serif" font-size="38" font-weight="700" text-anchor="middle" fill="#f5f8fc">32</text>
+<text x="240" y="328.5" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#b5c8dd">slots</text>
+<text x="488" y="148" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="start" fill="#f5f8fc">slot = sequence % 32</text>
+<rect x="488" y="178" width="469" height="50" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="511" y="211" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#f5f8fc">Record 31</text>
+<path d="M675,203 L771,203" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M760.7697057352859,209.2722467471679 L771,203 L760.7697057352859,196.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="810" y="211" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#60e8c2">Slot 31</text>
+<rect x="488" y="243" width="469" height="50" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="511" y="276" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#f5f8fc">Record 32</text>
+<path d="M675,268 L771,268" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M760.7697057352859,274.2722467471679 L771,268 L760.7697057352859,261.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="810" y="276" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#60e8c2">Slot 0</text>
+<rect x="488" y="308" width="469" height="50" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="511" y="341" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#f5f8fc">Record 33</text>
+<path d="M675,333 L771,333" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M760.7697057352859,339.2722467471679 L771,333 L760.7697057352859,326.7277532528321" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="810" y="341" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="start" fill="#ffb574">Slot 1</text>
+<text x="488" y="409" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="start" fill="#ffb574">Record 33 replaces record 1.</text>
+<text x="488" y="442" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="start" fill="#b5c8dd">A slow reader loses the older record.</text>
+</svg>

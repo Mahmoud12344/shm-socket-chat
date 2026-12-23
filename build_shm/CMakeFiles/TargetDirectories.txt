@@ -1,0 +1,5 @@
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/shm_backend.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/test_shm.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/test_shm_contract.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/edit_cache.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/rebuild_cache.dir

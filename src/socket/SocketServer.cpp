@@ -78,6 +78,7 @@ bool SocketServer::start(const ServerConfig& config) {
         if (c < 0x20 || c == 0x7f) return failStart("Server display names cannot contain control characters");
     const int fd = socket(AF_INET, SOCK_STREAM | SOCK_CLOEXEC, 0);
     { std::lock_guard lock(stateMutex_); serverFd_ = fd; }
+
     if (fd < 0) return failStart(std::string("socket failed: ") + std::strerror(errno));
     int reuse = 1;
     if (setsockopt(fd, SOL_SOCKET, SO_REUSEADDR, &reuse, sizeof(reuse)) < 0)
@@ -111,7 +112,7 @@ bool SocketServer::start(const ServerConfig& config) {
     publish(ServerEvent::Kind::Started, 0, "Listening on " + config.bindAddress + ":" + std::to_string(config.port));
     try {
         acceptThread_ = std::thread(&SocketServer::acceptLoop, this, fd);
-    } catch (const std::exception& error) {
+    } catch (const std::exception &error) {
         stop();
         return failStart(error.what());
     }

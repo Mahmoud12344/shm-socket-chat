@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsocket_backend.a CMakeFiles/socket_backend.dir/src/socket/SocketServer.cpp.o CMakeFiles/socket_backend.dir/src/socket/SocketClient.cpp.o CMakeFiles/socket_backend.dir/src/socket/SocketBackend.cpp.o
+/usr/bin/ranlib libsocket_backend.a

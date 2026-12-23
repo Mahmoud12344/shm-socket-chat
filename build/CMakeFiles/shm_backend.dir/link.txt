@@ -1,0 +1,2 @@
+/usr/bin/ar qc libshm_backend.a CMakeFiles/shm_backend.dir/src/shm/ShmSync.cpp.o CMakeFiles/shm_backend.dir/src/shm/ShmBackend.cpp.o
+/usr/bin/ranlib libshm_backend.a

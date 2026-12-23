@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+508140e36c33d6bbac55f98a3d1c6e94 CMakeFiles/os_chat_gui_autogen
+508140e36c33d6bbac55f98a3d1c6e94 CMakeFiles/test_room_workspace_autogen
+f5a7f28744bea89ea0b0cf5a0106f57f os_chat_gui_autogen/timestamp
+7eafcf29fcd14d2cd6695e8a0de975df test_room_workspace_autogen/timestamp

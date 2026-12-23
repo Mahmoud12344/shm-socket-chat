@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_shm.dir/link.d CMakeFiles/test_shm.dir/cli_tests/test_shm.cpp.o -o test_shm  libshm_backend.a -lrt

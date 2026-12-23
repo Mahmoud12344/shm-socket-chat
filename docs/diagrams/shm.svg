@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 565" width="1040" height="565" role="img"><title>A named semaphore guards the ring</title>
+<rect x="0" y="0" width="1040" height="565" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">A named semaphore guards the ring</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">04   /   SHARED MEMORY</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="31.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="137.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#60e8c2">Maya’s process</text>
+<path d="M137.0,148 L137.0,542" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="286.33333333333337" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="392.33333333333337" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#90b7ff">Semaphore</text>
+<path d="M392.33333333333337,148 L392.33333333333337,542" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="541.6666666666667" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="647.6666666666667" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#60e8c2">Shared ring</text>
+<path d="M647.6666666666667,148 L647.6666666666667,542" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="797.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="903.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#90b7ff">Omar’s reader</text>
+<path d="M903.0,148 L903.0,542" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M137.0,202 L392.33333333333337,202" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M382.1030390686193,208.2722467471679 L392.33333333333337,202 L382.1030390686193,195.7277532528321" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="215.66666666666669" y="171" width="98" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="264.6666666666667" y="190" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Acquire</text>
+<path d="M137.0,261 L647.6666666666667,261" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M637.4363724019527,267.2722467471679 L647.6666666666667,261 L637.4363724019527,254.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="208.33333333333337" y="230" width="368" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="392.33333333333337" y="249" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Fill a slot, then publish writeSeq</text>
+<path d="M137.0,320 L392.33333333333337,320" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M382.1030390686193,326.2722467471679 L392.33333333333337,320 L382.1030390686193,313.7277532528321" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="215.66666666666669" y="289" width="98" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="264.6666666666667" y="308" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Release</text>
+<path d="M903.0,379 L392.33333333333337,379" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M402.56362759804745,372.7277532528321 L392.33333333333337,379 L402.56362759804745,385.2722467471679" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="513.6666666666667" y="348" width="268" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="647.6666666666667" y="367" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Acquire on the next poll</text>
+<path d="M903.0,438 L647.6666666666667,438" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M657.8969609313808,431.7277532528321 L647.6666666666667,438 L657.8969609313808,444.2722467471679" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="666.3333333333334" y="407" width="218" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="775.3333333333334" y="426" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Copy unseen records</text>
+<path d="M903.0,497 L392.33333333333337,497" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M402.56362759804745,490.7277532528321 L392.33333333333337,497 L402.56362759804745,503.2722467471679" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="488.66666666666674" y="466" width="318" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="647.6666666666667" y="485" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Release before calling the UI</text>
+</svg>

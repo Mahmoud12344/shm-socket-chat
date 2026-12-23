@@ -1,0 +1,1622 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+      - "/bin/"
+    searched_directories:
+      - "/tmp/exebox-escape-1389573268/exeboxtools/uname"
+      - "/home/epic_dev/.gemini/antigravity/bin/uname"
+      - "/home/epic_dev/.dotnetup/uname"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/uname"
+      - "/home/epic_dev/.stripe/bin/uname"
+      - "/home/epic_dev/.local/bin/uname"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/uname"
+      - "/home/epic_dev/.local/share/fnm/uname"
+      - "/home/linuxbrew/.linuxbrew/bin/uname"
+      - "/home/linuxbrew/.linuxbrew/sbin/uname"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/uname"
+      - "/home/epic_dev/.cargo/bin/uname"
+      - "/home/epic_dev/.nix-profile/bin/uname"
+      - "/nix/var/nix/profiles/default/bin/uname"
+      - "/usr/local/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      The system is: Linux - 6.19.10-300.fc44.x86_64 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeUnixFindMake.cmake:5 (find_program)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_MAKE_PROGRAM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gmake"
+      - "make"
+      - "smake"
+    candidate_directories:
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    searched_directories:
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gmake"
+      - "/home/epic_dev/.gemini/antigravity/bin/gmake"
+      - "/home/epic_dev/.dotnetup/gmake"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gmake"
+      - "/home/epic_dev/.stripe/bin/gmake"
+      - "/home/epic_dev/.local/bin/gmake"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gmake"
+      - "/home/epic_dev/.local/share/fnm/gmake"
+      - "/home/linuxbrew/.linuxbrew/bin/gmake"
+      - "/home/linuxbrew/.linuxbrew/sbin/gmake"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gmake"
+      - "/home/epic_dev/.cargo/bin/gmake"
+      - "/home/epic_dev/.nix-profile/bin/gmake"
+      - "/nix/var/nix/profiles/default/bin/gmake"
+      - "/usr/local/bin/gmake"
+    found: "/usr/bin/gmake"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompiler.cmake:73 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:69 (_cmake_find_compiler)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER"
+    description: "CXX compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "c++"
+      - "CC"
+      - "g++"
+      - "aCC"
+      - "cl"
+      - "bcc"
+      - "xlC"
+      - "icpx"
+      - "icx"
+      - "clang++"
+    candidate_directories:
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/usr/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    searched_directories:
+      - "/tmp/exebox-escape-1389573268/exeboxtools/c++"
+      - "/home/epic_dev/.gemini/antigravity/bin/c++"
+      - "/home/epic_dev/.dotnetup/c++"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/c++"
+      - "/home/epic_dev/.stripe/bin/c++"
+      - "/home/epic_dev/.local/bin/c++"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/c++"
+      - "/home/epic_dev/.local/share/fnm/c++"
+      - "/home/linuxbrew/.linuxbrew/bin/c++"
+      - "/home/linuxbrew/.linuxbrew/sbin/c++"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/c++"
+      - "/home/epic_dev/.cargo/bin/c++"
+      - "/home/epic_dev/.nix-profile/bin/c++"
+      - "/nix/var/nix/profiles/default/bin/c++"
+      - "/usr/local/bin/c++"
+    found: "/usr/bin/c++"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:468 (find_file)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:506 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/share/cmake/Modules/"
+    found: "/usr/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /usr/bin/c++ 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is GNU, found in:
+        /home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/4.3.0/CompilerIdCXX/a.out
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/objcopy"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/readelf"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    searched_directories:
+      - "/usr/bin/dlltool"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/dlltool"
+      - "/home/epic_dev/.gemini/antigravity/bin/dlltool"
+      - "/home/epic_dev/.dotnetup/dlltool"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/dlltool"
+      - "/home/epic_dev/.stripe/bin/dlltool"
+      - "/home/epic_dev/.local/bin/dlltool"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/dlltool"
+      - "/home/epic_dev/.local/share/fnm/dlltool"
+      - "/home/linuxbrew/.linuxbrew/bin/dlltool"
+      - "/home/linuxbrew/.linuxbrew/sbin/dlltool"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/dlltool"
+      - "/home/epic_dev/.cargo/bin/dlltool"
+      - "/home/epic_dev/.nix-profile/bin/dlltool"
+      - "/nix/var/nix/profiles/default/bin/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/home/epic_dev/.dotnet/tools/dlltool"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/dlltool"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/dlltool"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    found: "/usr/bin/addr2line"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    searched_directories:
+      - "/usr/bin/tapi"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/tapi"
+      - "/home/epic_dev/.gemini/antigravity/bin/tapi"
+      - "/home/epic_dev/.dotnetup/tapi"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/tapi"
+      - "/home/epic_dev/.stripe/bin/tapi"
+      - "/home/epic_dev/.local/bin/tapi"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/tapi"
+      - "/home/epic_dev/.local/share/fnm/tapi"
+      - "/home/linuxbrew/.linuxbrew/bin/tapi"
+      - "/home/linuxbrew/.linuxbrew/sbin/tapi"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/tapi"
+      - "/home/epic_dev/.cargo/bin/tapi"
+      - "/home/epic_dev/.nix-profile/bin/tapi"
+      - "/nix/var/nix/profiles/default/bin/tapi"
+      - "/usr/local/bin/tapi"
+      - "/home/epic_dev/.dotnet/tools/tapi"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/tapi"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/tapi"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/tapi"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:18 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_AR"
+    description: "A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ar-16.2"
+      - "gcc-ar-16"
+      - "gcc-ar16"
+      - "gcc-ar"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    searched_directories:
+      - "/usr/bin/gcc-ar-16.2"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gcc-ar-16.2"
+      - "/home/epic_dev/.gemini/antigravity/bin/gcc-ar-16.2"
+      - "/home/epic_dev/.dotnetup/gcc-ar-16.2"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gcc-ar-16.2"
+      - "/home/epic_dev/.stripe/bin/gcc-ar-16.2"
+      - "/home/epic_dev/.local/bin/gcc-ar-16.2"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gcc-ar-16.2"
+      - "/home/epic_dev/.local/share/fnm/gcc-ar-16.2"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ar-16.2"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ar-16.2"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gcc-ar-16.2"
+      - "/home/epic_dev/.cargo/bin/gcc-ar-16.2"
+      - "/home/epic_dev/.nix-profile/bin/gcc-ar-16.2"
+      - "/nix/var/nix/profiles/default/bin/gcc-ar-16.2"
+      - "/usr/local/bin/gcc-ar-16.2"
+      - "/home/epic_dev/.dotnet/tools/gcc-ar-16.2"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/gcc-ar-16.2"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/gcc-ar-16.2"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/gcc-ar-16.2"
+      - "/usr/bin/gcc-ar-16"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gcc-ar-16"
+      - "/home/epic_dev/.gemini/antigravity/bin/gcc-ar-16"
+      - "/home/epic_dev/.dotnetup/gcc-ar-16"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gcc-ar-16"
+      - "/home/epic_dev/.stripe/bin/gcc-ar-16"
+      - "/home/epic_dev/.local/bin/gcc-ar-16"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gcc-ar-16"
+      - "/home/epic_dev/.local/share/fnm/gcc-ar-16"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ar-16"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ar-16"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gcc-ar-16"
+      - "/home/epic_dev/.cargo/bin/gcc-ar-16"
+      - "/home/epic_dev/.nix-profile/bin/gcc-ar-16"
+      - "/nix/var/nix/profiles/default/bin/gcc-ar-16"
+      - "/usr/local/bin/gcc-ar-16"
+      - "/home/epic_dev/.dotnet/tools/gcc-ar-16"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/gcc-ar-16"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/gcc-ar-16"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/gcc-ar-16"
+      - "/usr/bin/gcc-ar16"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gcc-ar16"
+      - "/home/epic_dev/.gemini/antigravity/bin/gcc-ar16"
+      - "/home/epic_dev/.dotnetup/gcc-ar16"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gcc-ar16"
+      - "/home/epic_dev/.stripe/bin/gcc-ar16"
+      - "/home/epic_dev/.local/bin/gcc-ar16"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gcc-ar16"
+      - "/home/epic_dev/.local/share/fnm/gcc-ar16"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ar16"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ar16"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gcc-ar16"
+      - "/home/epic_dev/.cargo/bin/gcc-ar16"
+      - "/home/epic_dev/.nix-profile/bin/gcc-ar16"
+      - "/nix/var/nix/profiles/default/bin/gcc-ar16"
+      - "/usr/local/bin/gcc-ar16"
+      - "/home/epic_dev/.dotnet/tools/gcc-ar16"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/gcc-ar16"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/gcc-ar16"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/gcc-ar16"
+    found: "/usr/bin/gcc-ar"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Compiler/GNU-FindBinUtils.cmake:30 (find_program)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:9 (project)"
+    mode: "program"
+    variable: "CMAKE_CXX_COMPILER_RANLIB"
+    description: "A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gcc-ranlib-16.2"
+      - "gcc-ranlib-16"
+      - "gcc-ranlib16"
+      - "gcc-ranlib"
+    candidate_directories:
+      - "/usr/bin/"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/"
+      - "/home/epic_dev/.gemini/antigravity/bin/"
+      - "/home/epic_dev/.dotnetup/"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/"
+      - "/home/epic_dev/.stripe/bin/"
+      - "/home/epic_dev/.local/bin/"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/"
+      - "/home/epic_dev/.local/share/fnm/"
+      - "/home/linuxbrew/.linuxbrew/bin/"
+      - "/home/linuxbrew/.linuxbrew/sbin/"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/"
+      - "/home/epic_dev/.cargo/bin/"
+      - "/home/epic_dev/.nix-profile/bin/"
+      - "/nix/var/nix/profiles/default/bin/"
+      - "/usr/local/bin/"
+      - "/home/epic_dev/.dotnet/tools/"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/"
+    searched_directories:
+      - "/usr/bin/gcc-ranlib-16.2"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gcc-ranlib-16.2"
+      - "/home/epic_dev/.gemini/antigravity/bin/gcc-ranlib-16.2"
+      - "/home/epic_dev/.dotnetup/gcc-ranlib-16.2"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gcc-ranlib-16.2"
+      - "/home/epic_dev/.stripe/bin/gcc-ranlib-16.2"
+      - "/home/epic_dev/.local/bin/gcc-ranlib-16.2"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gcc-ranlib-16.2"
+      - "/home/epic_dev/.local/share/fnm/gcc-ranlib-16.2"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ranlib-16.2"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ranlib-16.2"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gcc-ranlib-16.2"
+      - "/home/epic_dev/.cargo/bin/gcc-ranlib-16.2"
+      - "/home/epic_dev/.nix-profile/bin/gcc-ranlib-16.2"
+      - "/nix/var/nix/profiles/default/bin/gcc-ranlib-16.2"
+      - "/usr/local/bin/gcc-ranlib-16.2"
+      - "/home/epic_dev/.dotnet/tools/gcc-ranlib-16.2"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/gcc-ranlib-16.2"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/gcc-ranlib-16.2"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/gcc-ranlib-16.2"
+      - "/usr/bin/gcc-ranlib-16"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gcc-ranlib-16"
+      - "/home/epic_dev/.gemini/antigravity/bin/gcc-ranlib-16"
+      - "/home/epic_dev/.dotnetup/gcc-ranlib-16"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gcc-ranlib-16"
+      - "/home/epic_dev/.stripe/bin/gcc-ranlib-16"
+      - "/home/epic_dev/.local/bin/gcc-ranlib-16"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gcc-ranlib-16"
+      - "/home/epic_dev/.local/share/fnm/gcc-ranlib-16"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ranlib-16"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ranlib-16"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gcc-ranlib-16"
+      - "/home/epic_dev/.cargo/bin/gcc-ranlib-16"
+      - "/home/epic_dev/.nix-profile/bin/gcc-ranlib-16"
+      - "/nix/var/nix/profiles/default/bin/gcc-ranlib-16"
+      - "/usr/local/bin/gcc-ranlib-16"
+      - "/home/epic_dev/.dotnet/tools/gcc-ranlib-16"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/gcc-ranlib-16"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/gcc-ranlib-16"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/gcc-ranlib-16"
+      - "/usr/bin/gcc-ranlib16"
+      - "/tmp/exebox-escape-1389573268/exeboxtools/gcc-ranlib16"
+      - "/home/epic_dev/.gemini/antigravity/bin/gcc-ranlib16"
+      - "/home/epic_dev/.dotnetup/gcc-ranlib16"
+      - "/home/epic_dev/.local/share/dotnetup/dotnet/gcc-ranlib16"
+      - "/home/epic_dev/.stripe/bin/gcc-ranlib16"
+      - "/home/epic_dev/.local/bin/gcc-ranlib16"
+      - "/run/user/1000/fnm_multishells/175016_1796504108117/bin/gcc-ranlib16"
+      - "/home/epic_dev/.local/share/fnm/gcc-ranlib16"
+      - "/home/linuxbrew/.linuxbrew/bin/gcc-ranlib16"
+      - "/home/linuxbrew/.linuxbrew/sbin/gcc-ranlib16"
+      - "/home/epic_dev/.config/adb-fastboot/platform-tools/gcc-ranlib16"
+      - "/home/epic_dev/.cargo/bin/gcc-ranlib16"
+      - "/home/epic_dev/.nix-profile/bin/gcc-ranlib16"
+      - "/nix/var/nix/profiles/default/bin/gcc-ranlib16"
+      - "/usr/local/bin/gcc-ranlib16"
+      - "/home/epic_dev/.dotnet/tools/gcc-ranlib16"
+      - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts/gcc-ranlib16"
+      - "/home/epic_dev/.local/share/dotnet/.dotnet/tools/gcc-ranlib16"
+      - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets/gcc-ranlib16"
+    found: "/usr/bin/gcc-ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/tmp/exebox-escape-1389573268/exeboxtools"
+        - "/home/epic_dev/.gemini/antigravity/bin"
+        - "/home/epic_dev/.dotnetup"
+        - "/home/epic_dev/.local/share/dotnetup/dotnet"
+        - "/home/epic_dev/.stripe/bin"
+        - "/home/epic_dev/.local/share/../bin"
+        - "/run/user/1000/fnm_multishells/175016_1796504108117/bin"
+        - "/home/epic_dev/.local/share/fnm"
+        - "/home/linuxbrew/.linuxbrew/bin"
+        - "/home/linuxbrew/.linuxbrew/sbin"
+        - "/home/epic_dev/.config/adb-fastboot/platform-tools"
+        - "/home/epic_dev/.cargo/bin"
+        - "/home/epic_dev/.local/bin"
+        - "/home/epic_dev/.nix-profile/bin"
+        - "/nix/var/nix/profiles/default/bin"
+        - "/usr/local/bin"
+        - "/usr/bin"
+        - "/home/epic_dev/.dotnet/tools"
+        - "/home/epic_dev/.local/share/JetBrains/Toolbox/scripts"
+        - "/home/epic_dev/.local/share/dotnet/.dotnet/tools"
+        - "/home/epic_dev/.gemini/antigravity/plugin_bin/gsheets"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr"
+      binary: "/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_226f9/fast
+        gmake[1]: Entering directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_226f9.dir/build.make CMakeFiles/cmTC_226f9.dir/build
+        gmake[2]: Entering directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr'
+        Building CXX object CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o
+        /usr/bin/c++   -v -o CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) 
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_226f9.dir/'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_226f9.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccHNxfKg.s
+        GNU C++20 (GCC) version 16.2.1 20260819 (Red Hat 16.2.1-2) (x86_64-redhat-linux)
+        	compiled by GNU C version 16.2.1 20260819 (Red Hat 16.2.1-2), GMP version 6.3.0, MPFR version 4.2.2, MPC version 1.4.1, isl version isl-0.24-GMP
+        
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/include-fixed"
+        ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/../../../../x86_64-redhat-linux/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16
+         /usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/x86_64-redhat-linux
+         /usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/backward
+         /usr/lib/gcc/x86_64-redhat-linux/16/include
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Compiler executable checksum: 65ab9aa42e0ee60985a3e473fe6610c4
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_226f9.dir/'
+         as -v --64 -o CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccHNxfKg.s
+        GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.'
+        Linking CXX executable cmTC_226f9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_226f9.dir/link.txt --verbose=1
+        Using built-in specs.
+        COLLECT_GCC=/usr/bin/c++
+        COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper
+        OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
+        OFFLOAD_TARGET_DEFAULT=1
+        Target: x86_64-redhat-linux
+        Configured with: ../configure --enable-bootstrap --enable-languages=c,c++,fortran,objc,obj-c++,ada,go,d,m2,cobol,algol68,lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none,amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp
+        Thread model: posix
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) 
+        COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/
+        LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_226f9' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_226f9.'
+         /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cch0A8UU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_226f9 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
+        collect2 version 16.2.1 20260819 (Red Hat 16.2.1-2)
+        /usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cch0A8UU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_226f9 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o
+        GNU ld version 2.46.1-1.fc44
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_226f9' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_226f9.'
+        /usr/bin/c++  -v -Wl,-v CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_226f9
+        gmake[2]: Leaving directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr'
+        gmake[1]: Leaving directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:217 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16]
+          add: [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/x86_64-redhat-linux]
+          add: [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/backward]
+          add: [/usr/lib/gcc/x86_64-redhat-linux/16/include]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16] ==> [/usr/include/c++/16]
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/x86_64-redhat-linux] ==> [/usr/include/c++/16/x86_64-redhat-linux]
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/backward] ==> [/usr/include/c++/16/backward]
+        collapse include dir [/usr/lib/gcc/x86_64-redhat-linux/16/include] ==> [/usr/lib/gcc/x86_64-redhat-linux/16/include]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/usr/include/c++/16;/usr/include/c++/16/x86_64-redhat-linux;/usr/include/c++/16/backward;/usr/lib/gcc/x86_64-redhat-linux/16/include;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_226f9/fast]
+        ignore line: [gmake[1]: Entering directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr']
+        ignore line: [/usr/bin/gmake  -f CMakeFiles/cmTC_226f9.dir/build.make CMakeFiles/cmTC_226f9.dir/build]
+        ignore line: [gmake[2]: Entering directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-qjM3vr']
+        ignore line: [Building CXX object CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) ]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_226f9.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/cc1plus -quiet -v -D_GNU_SOURCE /usr/share/cmake/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_226f9.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -mtls-dialect=gnu2 -version -o /tmp/ccHNxfKg.s]
+        ignore line: [GNU C++20 (GCC) version 16.2.1 20260819 (Red Hat 16.2.1-2) (x86_64-redhat-linux)]
+        ignore line: [	compiled by GNU C version 16.2.1 20260819 (Red Hat 16.2.1-2)  GMP version 6.3.0  MPFR version 4.2.2  MPC version 1.4.1  isl version isl-0.24-GMP]
+        ignore line: []
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/include-fixed"]
+        ignore line: [ignoring nonexistent directory "/usr/lib/gcc/x86_64-redhat-linux/16/../../../../x86_64-redhat-linux/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/x86_64-redhat-linux]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/16/../../../../include/c++/16/backward]
+        ignore line: [ /usr/lib/gcc/x86_64-redhat-linux/16/include]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Compiler executable checksum: 65ab9aa42e0ee60985a3e473fe6610c4]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_226f9.dir/']
+        ignore line: [ as -v --64 -o CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccHNxfKg.s]
+        ignore line: [GNU assembler version 2.46.1 (x86_64-redhat-linux) using BFD version version 2.46.1-1.fc44]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.']
+        ignore line: [Linking CXX executable cmTC_226f9]
+        ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_226f9.dir/link.txt --verbose=1]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/usr/bin/c++]
+        ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper]
+        ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
+        ignore line: [OFFLOAD_TARGET_DEFAULT=1]
+        ignore line: [Target: x86_64-redhat-linux]
+        ignore line: [Configured with: ../configure --enable-bootstrap --enable-languages=c c++ fortran objc obj-c++ ada go d m2 cobol algol68 lto --prefix=/usr --mandir=/usr/share/man --infodir=/usr/share/info --with-bugurl=https://bugzilla.redhat.com/ --enable-shared --enable-threads=posix --enable-checking=release --enable-multilib --with-system-zlib --enable-__cxa_atexit --disable-libunwind-exceptions --enable-gnu-unique-object --enable-linker-build-id --with-gcc-major-version-only --enable-libstdcxx-backtrace --with-libstdcxx-zoneinfo=/usr/share/zoneinfo --with-linker-hash-style=gnu --enable-plugin --enable-initfini-array --with-isl=/builddir/build/BUILD/gcc-16.2.1-build/gcc-16.2.1-20260819/obj-x86_64-redhat-linux/isl-install --enable-offload-targets=nvptx-none amdgcn-amdhsa --enable-offload-defaulted --without-cuda-driver --enable-gnu-indirect-function --enable-cet --with-tune=generic --with-tls=gnu2 --with-arch_32=i686 --build=x86_64-redhat-linux --with-build-config=bootstrap-lto --enable-link-serialization=1 --disable-libssp]
+        ignore line: [Thread model: posix]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 16.2.1 20260819 (Red Hat 16.2.1-2) (GCC) ]
+        ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/16/:/usr/libexec/gcc/x86_64-redhat-linux/:/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/]
+        ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-redhat-linux/16/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/:/lib/../lib64/:/usr/lib/../lib64/:/usr/lib/gcc/x86_64-redhat-linux/16/../../../:/lib/:/usr/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_226f9' '-foffload-options=-l_GCC_stdc++' '-foffload-options=-l_GCC_m' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-mtls-dialect=gnu2' '-dumpdir' 'cmTC_226f9.']
+        link line: [ /usr/libexec/gcc/x86_64-redhat-linux/16/collect2 -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cch0A8UU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_226f9 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+          arg [/usr/libexec/gcc/x86_64-redhat-linux/16/collect2] ==> ignore
+          arg [-plugin] ==> ignore
+          arg [/usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so] ==> ignore
+          arg [-plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper] ==> ignore
+          arg [-plugin-opt=-fresolution=/tmp/cch0A8UU.res] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [-plugin-opt=-pass-through=-latomic_asneeded] ==> ignore
+          arg [-plugin-opt=-pass-through=-lc] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
+          arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
+          arg [--build-id] ==> ignore
+          arg [--no-add-needed] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_226f9] ==> ignore
+          arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/16] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/16]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/usr/lib/gcc/x86_64-redhat-linux/16/../../..] ==> dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../..]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-v] ==> ignore
+          arg [CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [-latomic_asneeded] ==> lib [atomic_asneeded]
+          arg [-lc] ==> lib [c]
+          arg [-lgcc_s] ==> lib [gcc_s]
+          arg [-lgcc] ==> lib [gcc]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o]
+          arg [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o] ==> obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+        ignore line: [collect2 version 16.2.1 20260819 (Red Hat 16.2.1-2)]
+        ignore line: [/usr/bin/ld -plugin /usr/libexec/gcc/x86_64-redhat-linux/16/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-redhat-linux/16/lto-wrapper -plugin-opt=-fresolution=/tmp/cch0A8UU.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-latomic_asneeded -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --no-add-needed --eh-frame-hdr --hash-style=gnu -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_226f9 /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o /usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o -L/usr/lib/gcc/x86_64-redhat-linux/16 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/usr/lib/gcc/x86_64-redhat-linux/16/../../.. -L/lib -L/usr/lib -v CMakeFiles/cmTC_226f9.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -latomic_asneeded -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-redhat-linux/16/crtend.o /usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o]
+        linker tool for 'CXX': /usr/bin/ld
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crt1.o] ==> [/usr/lib64/crt1.o]
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crti.o] ==> [/usr/lib64/crti.o]
+        collapse obj [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64/crtn.o] ==> [/usr/lib64/crtn.o]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/16] ==> [/usr/lib/gcc/x86_64-redhat-linux/16]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../../../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/usr/lib/gcc/x86_64-redhat-linux/16/../../..] ==> [/usr/lib]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        implicit libs: [stdc++;m;gcc_s;gcc;atomic_asneeded;c;gcc_s;gcc]
+        implicit objs: [/usr/lib64/crt1.o;/usr/lib64/crti.o;/usr/lib/gcc/x86_64-redhat-linux/16/crtbegin.o;/usr/lib/gcc/x86_64-redhat-linux/16/crtend.o;/usr/lib64/crtn.o]
+        implicit dirs: [/usr/lib/gcc/x86_64-redhat-linux/16;/usr/lib64;/lib64;/usr/lib;/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "/usr/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "/usr/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:9 (project)"
+    message: |
+      Running the CXX compiler's linker: "/usr/bin/ld" "-v"
+      GNU ld version 2.46.1-1.fc44
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "/usr/share/cmake/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "CMakeLists.txt:26 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob"
+      binary: "/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3aac2/fast
+        gmake[1]: Entering directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3aac2.dir/build.make CMakeFiles/cmTC_3aac2.dir/build
+        gmake[2]: Entering directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob'
+        Building CXX object CMakeFiles/cmTC_3aac2.dir/src.cxx.o
+        /usr/bin/c++ -DCMAKE_HAVE_LIBC_PTHREAD  -std=c++17 -o CMakeFiles/cmTC_3aac2.dir/src.cxx.o -c /home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob/src.cxx
+        Linking CXX executable cmTC_3aac2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3aac2.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_3aac2.dir/src.cxx.o -o cmTC_3aac2
+        gmake[2]: Leaving directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob'
+        gmake[1]: Leaving directory '/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_shm/CMakeFiles/CMakeScratch/TryCompile-EK9zob'
+        
+      exitCode: 0
+...

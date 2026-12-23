@@ -1,0 +1,11 @@
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/shm_backend.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/test_shm.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/test_shm_contract.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/os_chat_gui.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/test_room_workspace.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/edit_cache.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/rebuild_cache.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/os_chat_gui_autogen_timestamp_deps.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/os_chat_gui_autogen.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/test_room_workspace_autogen_timestamp_deps.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_gui_shm/CMakeFiles/test_room_workspace_autogen.dir

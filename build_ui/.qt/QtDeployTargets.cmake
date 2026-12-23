@@ -1,0 +1,4 @@
+set(__QT_DEPLOY_TARGET_os_chat_gui_FILE /home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/os_chat_gui)
+set(__QT_DEPLOY_TARGET_os_chat_gui_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_test_room_workspace_FILE /home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/test_room_workspace)
+set(__QT_DEPLOY_TARGET_test_room_workspace_TYPE EXECUTABLE)

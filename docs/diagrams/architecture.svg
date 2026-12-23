@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 446" width="1040" height="446" role="img"><title>Each room uses one backend</title>
+<rect x="0" y="0" width="1040" height="446" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">Each room uses one backend</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">02   /   COMPONENTS</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="34" y="211" width="213" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="35" y="223" width="4" height="58" rx="2" fill="#90b7ff" stroke="none" stroke-width="2"/>
+<text x="140.5" y="244" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#90b7ff">Qt room</text>
+<text x="140.5" y="271" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">RoomSession</text>
+<rect x="335" y="211" width="261" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="336" y="223" width="4" height="58" rx="2" fill="#f5f8fc" stroke="none" stroke-width="2"/>
+<text x="465.5" y="244" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#f5f8fc">IChatBackend</text>
+<text x="465.5" y="271" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">trySendMessage()</text>
+<path d="M247,252 L325,252" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M314.7697057352859,258.2722467471679 L325,252 L314.7697057352859,245.7277532528321" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="291" y="236" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#b5c8dd">calls</text>
+<rect x="692" y="99" width="314" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="693" y="111" width="4" height="58" rx="2" fill="#ffb574" stroke="none" stroke-width="2"/>
+<text x="849.0" y="132" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#ffb574">SocketBackend</text>
+<text x="849.0" y="159" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">TCP client</text>
+<path d="M596,238 L641,238 L641,140 L682,140" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M671.7697057352859,146.2722467471679 L682,140 L671.7697057352859,133.7277532528321" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="692" y="211" width="314" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="693" y="223" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="849.0" y="244" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">ShmBackend</text>
+<text x="849.0" y="271" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Mapped ring buffer</text>
+<path d="M596,252 L641,252 L641,252 L682,252" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M671.7697057352859,258.2722467471679 L682,252 L671.7697057352859,245.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="692" y="323" width="314" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="693" y="335" width="4" height="58" rx="2" fill="#b5c8dd" stroke="none" stroke-width="2"/>
+<text x="849.0" y="356" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#b5c8dd">MockBackend</text>
+<text x="849.0" y="383" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">In-process simulation</text>
+<path d="M596,266 L641,266 L641,364 L682,364" fill="none" stroke="#b5c8dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M671.7697057352859,370.2722467471679 L682,364 L671.7697057352859,357.7277532528321" fill="none" stroke="#b5c8dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 388" width="1040" height="388" role="img"><title>TCP broadcasts the complete line</title>
+<rect x="0" y="0" width="1040" height="388" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">TCP broadcasts the complete line</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">03   /   SOCKETS</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="31.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="137.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#90b7ff">Maya’s client</text>
+<path d="M137.0,148 L137.0,365" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="414.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="520.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#ffb574">SocketServer</text>
+<path d="M520.0,148 L520.0,365" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<rect x="797.0" y="95" width="212" height="51" rx="14" fill="#172940" stroke="none" stroke-width="2"/>
+<text x="903.0" y="128" font-family="Arial, sans-serif" font-size="21" font-weight="600" text-anchor="middle" fill="#90b7ff">Omar’s client</text>
+<path d="M903.0,148 L903.0,365" fill="none" stroke="#344963" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<path d="M137.0,202 L520.0,202" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M509.7697057352859,208.2722467471679 L520.0,202 L509.7697057352859,195.7277532528321" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="189.5" y="171" width="278" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="328.5" y="190" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Send “Maya: Hi” + newline</text>
+<path d="M520.0,261 L903.0,261" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M892.7697057352859,267.2722467471679 L903.0,261 L892.7697057352859,254.7277532528321" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="572.5" y="230" width="278" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="711.5" y="249" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Forward the complete line</text>
+<path d="M520.0,320 L137.0,320" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M147.23029426471408,313.7277532528321 L137.0,320 L147.23029426471408,326.2722467471679" fill="none" stroke="#ffb574" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="224.5" y="289" width="208" height="25" rx="3" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="328.5" y="308" font-family="Arial, sans-serif" font-size="19" font-weight="500" text-anchor="middle" fill="#f5f8fc">Echo to the sender</text>
+</svg>

@@ -1,0 +1,8 @@
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/os_chat_gui.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/test_room_workspace.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/edit_cache.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/rebuild_cache.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/os_chat_gui_autogen_timestamp_deps.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/os_chat_gui_autogen.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/test_room_workspace_autogen_timestamp_deps.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build_ui/CMakeFiles/test_room_workspace_autogen.dir

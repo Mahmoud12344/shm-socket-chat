@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" width="1040" height="460" role="img"><title>A shared room from creation to cleanup</title>
+<rect x="0" y="0" width="1040" height="460" rx="18" fill="#0d1829" stroke="none" stroke-width="2"/>
+<text x="34" y="48" font-family="Arial, sans-serif" font-size="28" font-weight="600" text-anchor="start" fill="#f5f8fc">A shared room from creation to cleanup</text>
+<text x="1006" y="46" font-family="monospace" font-size="17" font-weight="600" text-anchor="end" fill="#b5c8dd">05   /   LIFECYCLE</text>
+<path d="M34,71 L1006,71" fill="none" stroke="#344963" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="34" y="104" width="282" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="35" y="116" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="175.0" y="137" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">Create or join</text>
+<text x="175.0" y="164" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Open and map the room</text>
+<rect x="379" y="104" width="282" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="380" y="116" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="520.0" y="137" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">Register</text>
+<text x="520.0" y="164" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Claim a free user slot</text>
+<path d="M316,145 L370,145" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M359.7697057352859,151.2722467471679 L370,145 L359.7697057352859,138.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="724" y="104" width="282" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="725" y="116" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="865.0" y="137" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">Connected</text>
+<text x="865.0" y="164" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Run the reader thread</text>
+<path d="M661,145 L715,145" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M704.7697057352859,151.2722467471679 L715,145 L704.7697057352859,138.7277532528321" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M865,186 L865,276" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M858.7277532528321,265.7697057352859 L865,276 L871.2722467471679,265.7697057352859" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="921" y="236" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#b5c8dd">Leave</text>
+<rect x="724" y="286" width="282" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="725" y="298" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="865.0" y="319" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">Disconnect</text>
+<text x="865.0" y="346" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Stop reader and lock</text>
+<path d="M724,327 L668,327" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M678.2302942647141,320.7277532528321 L668,327 L678.2302942647141,333.2722467471679" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="379" y="286" width="282" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="380" y="298" width="4" height="58" rx="2" fill="#f5f8fc" stroke="none" stroke-width="2"/>
+<text x="520.0" y="319" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#f5f8fc">Last user?</text>
+<text x="520.0" y="346" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Free slot and check count</text>
+<rect x="34" y="248" width="249" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="35" y="260" width="4" height="58" rx="2" fill="#60e8c2" stroke="none" stroke-width="2"/>
+<text x="158.5" y="281" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#60e8c2">Unlink names</text>
+<text x="158.5" y="308" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Last participant leaves</text>
+<path d="M379,327 L338,327 L338,289 L292,289" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M302.2302942647141,282.7277532528321 L292,289 L302.2302942647141,295.2722467471679" fill="none" stroke="#60e8c2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="313" y="275" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#60e8c2">Yes</text>
+<rect x="34" y="350" width="249" height="82" rx="12" fill="#172940" stroke="#344963" stroke-width="2"/>
+<rect x="35" y="362" width="4" height="58" rx="2" fill="#90b7ff" stroke="none" stroke-width="2"/>
+<text x="158.5" y="383" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#90b7ff">Keep names</text>
+<text x="158.5" y="410" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#f5f8fc">Others remain</text>
+<path d="M379,327 L338,327 L338,391 L292,391" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M302.2302942647141,384.7277532528321 L292,391 L302.2302942647141,397.2722467471679" fill="none" stroke="#90b7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="313" y="377" font-family="Arial, sans-serif" font-size="17" font-weight="600" text-anchor="middle" fill="#90b7ff">No</text>
+</svg>

@@ -1,0 +1,6 @@
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build/Desktop_Debug/CMakeFiles/socket_backend.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build/Desktop_Debug/CMakeFiles/test_socket.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build/Desktop_Debug/CMakeFiles/shm_backend.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build/Desktop_Debug/CMakeFiles/test_shm.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build/Desktop_Debug/CMakeFiles/edit_cache.dir
+/home/epic_dev/matrixArchiveClone/material/os/project/os-chat/build/Desktop_Debug/CMakeFiles/rebuild_cache.dir
